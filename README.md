@@ -8,3 +8,4 @@
 |---|---|---|
 | 1 | Базові алгоритми класифікації у Scikit-learn (датасет RT-IoT2022) | [lab1/lab1.ipynb](lab1/lab1.ipynb) |
 | 2 | Зниження розмірності, кластеризація та класифікація текстових даних (RT-IoT2022, MITRE TRAM) | [lab2/lab2.ipynb](lab2/lab2.ipynb) |
+| 3 | Знайомство з нейронними мережами (RT-IoT2022, Malimg, MITRE TRAM) | [lab3/lab3.ipynb](lab3/lab3.ipynb) |
